@@ -38,9 +38,6 @@ Two end-to-end SQL analysis projects demonstrating real-world data skills — fr
 
 ## Author
 
-**Tanmay** — B.Tech Computer Science, RKGIT Ghaziabad (2026)
-
-IEEE Published Researcher — *AI-Based Face Anti-Spoofing using Deep Reinforcement Learning*, ICASS-2026, IEEE Delhi Section
-
-- LinkedIn: [your LinkedIn URL]
-- GitHub: [your GitHub URL]
+**Tanmay** — B.Tech Computer Science
+- LinkedIn: - [linkedin.com/in/tanmay-katara-9b7a65301](https://www.linkedin.com/in/tanmay-katara-9b7a65301/)
+- GitHub: - [github.com/tanmayx999](https://github.com/tanmayx999)
