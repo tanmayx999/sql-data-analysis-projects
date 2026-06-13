@@ -2,7 +2,7 @@
 
 **Tool:** MySQL &nbsp;|&nbsp; **Role Target:** Data Analyst &nbsp;|&nbsp; **Author:** Tanmay
 
-Two end-to-end SQL analysis projects demonstrating real-world data skills — from schema design to actionable business insights.
+Two end-to-end SQL analysis projects demonstrating real-world data skills — from schema design to actionable business insights..
 
 ---
 
